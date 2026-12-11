@@ -42,10 +42,16 @@ export const navItems: NavItem[] = [
 ];
 
 export const stats = [
-  { icon: Globe2, value: 150,  suffix: "K", label: "Students guided globally" },
+  { icon: Globe2, value: 200,  suffix: "K", label: "Students guided globally" },
   { icon: Building2, value: 50,  suffix: "+", label: "Countries We Serve" },
-  { icon: ShieldCheck, value: 96, suffix: "%", label: "Visa success support rate" },
+  { icon: ShieldCheck, value: 90, suffix: "%", label: "Visa success support rate" },
   { icon: Award, value: 150, suffix: "", label: "Scholarships unlocked" }
+];
+export const stats2 = [
+  { icon: Globe2, value: 200,  suffix: "K", label: "Students guided globally" },
+  { icon: Building2, value: 50,  suffix: "+", label: "Countries We Serve" },
+  { icon: ShieldCheck, value: 90, suffix: "%", label: "Visa success support rate" },
+  { icon: Award, value: 500, suffix: "", label: "Your Successful Students" }
 ];
 
 export const destinations: Destination[] = [

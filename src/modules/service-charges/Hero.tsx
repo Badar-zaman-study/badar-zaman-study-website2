@@ -2,8 +2,7 @@
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, ChevronRight, Globe2, PlayCircle, Send } from "lucide-react";
-import { stats } from "@/src/lib/data";
+import { ChevronRight,  Send } from "lucide-react";
 import { FadeIn } from "@/src/components/motion/fade-in";
 import { useApplyModal } from "@/src/components/providers/apply-modal-provider";
 

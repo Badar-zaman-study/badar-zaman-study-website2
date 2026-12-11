@@ -1,6 +1,6 @@
 import React from 'react'
 import { Hero } from './Hero'
-import OurSuccess from '../home/OurSuccess'
+import OurSuccess from '../home/OurSuccess2'
 import StudentsPortfolio from './StudentsPortfolio'
 import NextSuccessStory from '@/src/components/NextSuccessStory'
 
